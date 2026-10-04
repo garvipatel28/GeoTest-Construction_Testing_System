@@ -27,13 +27,9 @@
 
             <!-- GeoTest Logo -->
 
-            <a href="LandingPage.aspx" class="logo">
-
-                <img src="~/Images/GeoTest - logo.png"
-                     alt="GeoTest Logo"
-                     class="logo-image" />
-
-            </a>
+            <h2>
+                GeoTest
+            </h2>
 
 
             <!-- Navigation -->
@@ -580,9 +576,9 @@
 
             <div class="footer-column footer-brand">
 
-                <img src="../Images/GeoTest - logo.png"
-                     alt="GeoTest Logo"
-                     class="footer-logo" />
+                <h2>
+                    GeoTest
+                </h2>
 
                 <p>
                     Professional testing solutions for
