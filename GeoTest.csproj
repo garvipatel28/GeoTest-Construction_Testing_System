@@ -115,7 +115,6 @@
     <Content Include="Content\bootstrap.min.css" />
     <Content Include="Content\bootstrap.rtl.css" />
     <Content Include="Content\bootstrap.rtl.min.css" />
-    <Content Include="Content\GeoTest\about.css" />
     <Content Include="Content\GeoTest\add-employee.css" />
     <Content Include="Content\GeoTest\addmachine.css" />
     <Content Include="Content\GeoTest\employees.css" />
@@ -160,7 +159,6 @@
     <Content Include="Pages\Authentication\ResetPassword.aspx" />
     <Content Include="Pages\Authentication\SignUp.aspx" />
     <Content Include="Pages\Authentication\OTPVerification.aspx" />
-    <Content Include="Pages\Guest\AboutUs.aspx" />
     <Content Include="Pages\Guest\LandingPage.aspx" />
     <Content Include="Scripts\bootstrap.bundle.js" />
     <Content Include="Scripts\bootstrap.bundle.min.js" />
@@ -354,13 +352,6 @@
     </Compile>
     <Compile Include="Pages\Authentication\OTPVerification.aspx.designer.cs">
       <DependentUpon>OTPVerification.aspx</DependentUpon>
-    </Compile>
-    <Compile Include="Pages\Guest\AboutUs.aspx.cs">
-      <DependentUpon>AboutUs.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="Pages\Guest\AboutUs.aspx.designer.cs">
-      <DependentUpon>AboutUs.aspx</DependentUpon>
     </Compile>
     <Compile Include="Pages\Guest\LandingPage.aspx.cs">
       <DependentUpon>LandingPage.aspx</DependentUpon>
